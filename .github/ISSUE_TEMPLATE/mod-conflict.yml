@@ -1,0 +1,59 @@
+name: Mod conflict
+description: Report a problem between Sanzaru and another mod
+title: "[Mod conflict]: "
+labels: ["mod-conflict"]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        This issue will be public. Please don't include personal information,
+        such as player names, account IDs or contact details. Feel free to blank
+        out names in your logs.
+  - type: dropdown
+    id: game
+    attributes:
+      label: Game
+      options:
+        - PEAK
+        - Super Battle Golf
+    validations:
+      required: true
+  - type: input
+    id: mod-version
+    attributes:
+      label: Sanzaru mod version
+      placeholder: For example, 1.0.9
+    validations:
+      required: true
+  - type: input
+    id: other-mod
+    attributes:
+      label: Other mod's name and version
+      description: If more mods are involved, list each one with its version.
+    validations:
+      required: true
+  - type: input
+    id: other-mod-link
+    attributes:
+      label: Thunderstore link of the other mod
+      placeholder: https://thunderstore.io/...
+  - type: textarea
+    id: clash
+    attributes:
+      label: What clashes?
+      description: >-
+        Describe what happens when the mods are used together, for example if
+        another PvP or team mod clashes with Sanzaru's team options. Does the
+        problem go away when you disable the other mod?
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: >-
+        Paste BepInEx/LogOutput.log here. In r2modman, go to Settings > Browse
+        profile folder to find it. Please remove player names and other personal
+        information first. If you want to upload a file instead, drag it into a
+        comment after you submit this issue.
+      render: text

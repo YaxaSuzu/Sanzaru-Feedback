@@ -1,0 +1,71 @@
+name: Bug report
+description: Report a bug, crash or unexpected behavior in a Sanzaru mod
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        This issue will be public. Please don't include personal information,
+        such as player names, account IDs or contact details. Feel free to blank
+        out names in your logs.
+  - type: dropdown
+    id: game
+    attributes:
+      label: Game
+      options:
+        - PEAK
+        - Super Battle Golf
+    validations:
+      required: true
+  - type: input
+    id: mod-version
+    attributes:
+      label: Sanzaru mod version
+      description: You can find the installed version in your mod manager.
+      placeholder: For example, 1.0.9
+    validations:
+      required: true
+  - type: dropdown
+    id: host-or-guest
+    attributes:
+      label: Were you the host or a guest?
+      options:
+        - Host
+        - Guest
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe what happened and what you expected to happen instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: What were you doing when it happened? Is it possible to make it happen again?
+    validations:
+      required: true
+  - type: textarea
+    id: players-roles-teams
+    attributes:
+      label: Players, roles and teams
+      description: Optional. How many people were playing, and which roles and teams were used?
+  - type: textarea
+    id: other-mods
+    attributes:
+      label: Other mods installed
+      description: List the other mods you have installed and their versions, or write "None".
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: >-
+        Paste BepInEx/LogOutput.log here. In r2modman, go to Settings > Browse
+        profile folder to find it. For PEAK, Player.log is also helpful. Please
+        remove player names and other personal information first. If you want to
+        upload a file instead, drag it into a comment after you submit this issue.
+      render: text
