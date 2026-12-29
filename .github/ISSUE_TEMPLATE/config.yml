@@ -1,1 +1,5 @@
 blank_issues_enabled: false
+contact_links:
+  - name: Private request
+    url: https://docs.google.com/forms/d/e/1FAIpQLSc_1UzjVsFmV3TPrawoY3PFYy0hpnJfc01KGVorr3Gfxg50Ow/viewform
+    about: Send a request or report that only Yaxa will see. Nothing you send here is posted publicly.

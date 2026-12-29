@@ -21,7 +21,7 @@ Copy your logs soon after the problem happens, because starting the game again u
 
 ## Privacy
 
-Issues are public, so don't post personal information, such as player names, account IDs or contact details. Feel free to blank out names in your logs before sharing them. For something private, use the private request form linked on the [New issue page](https://github.com/YaxaSuzu/Sanzaru-Feedback/issues/new/choose).
+Issues are public, so don't post personal information, such as player names, account IDs or contact details. Feel free to blank out names in your logs before sharing them. For something private, use the [private request form](https://docs.google.com/forms/d/e/1FAIpQLSc_1UzjVsFmV3TPrawoY3PFYy0hpnJfc01KGVorr3Gfxg50Ow/viewform). It's also linked on the [New issue page](https://github.com/YaxaSuzu/Sanzaru-Feedback/issues/new/choose).
 
 ---
 
